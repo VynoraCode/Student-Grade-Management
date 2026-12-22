@@ -13,15 +13,15 @@ Features
 - Display a class summary and student reports.
   
 Technologies Used
--Java
--Eclipse IDE
+- Java
+- Eclipse IDE
 
 Concepts Used
--Arrays
--Loops
--Conditional Statements
--Scanner Class
-String Validation
+- Arrays
+- Loops
+- Conditional Statements
+- Scanner Class
+- String Validation
 
 Author
 VynoraCode
